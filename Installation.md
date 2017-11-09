@@ -1,0 +1,25 @@
+## Install dependencies 
+
+
+## Create ROS workspace
+```
+mkdir -p DD2465_ws
+cd DD2465_ws/src
+catkin_init_workspace
+cd ..
+echo "export DD2465_WS='$(pwd)'" >> ~/.bashrc
+echo "source $(pwd)/devel/setup.bash" >> ~/.bashrc
+catkin_make
+```
+
+
+## Clone ROS packages
+
+```
+bash
+git clone https://github.com/YoshuaNava/spinning_lidar_mapping.git
+
+```
+
+## Build
+
