@@ -3,7 +3,7 @@
 
 ## Create ROS workspace
 ```
-mkdir -p DD2465_ws
+mkdir -p DD2465_ws/src
 cd DD2465_ws/src
 catkin_init_workspace
 cd ..
