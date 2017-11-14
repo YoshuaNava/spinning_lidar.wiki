@@ -19,7 +19,7 @@ catkin_make
 ```
 bash
 cd $DD2465_WS/src
-git clone https://github.com/YoshuaNava/spinning_lidar_mapping.git
+git clone https://github.com/YoshuaNava/spinning_lidar.git
 
 ```
 
