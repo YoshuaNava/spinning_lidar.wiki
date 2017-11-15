@@ -25,5 +25,7 @@ git clone https://github.com/YoshuaNava/spinning_lidar.git
 
 ## Build
 ```
-
+bash
+cd $DD2465_WS
+catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
