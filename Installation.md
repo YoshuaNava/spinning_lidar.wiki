@@ -1,4 +1,6 @@
-## Install dependencies 
+# ROS workspace setup
+
+## Install dependencies
 ```
 
 ```
@@ -29,3 +31,4 @@ bash
 cd $DD2465_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
+
