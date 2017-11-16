@@ -2,7 +2,7 @@
 
 ## Install dependencies
 ```
-
+sudo apt-get install ros-kinetic-urg-node
 ```
 
 ## Create ROS workspace
