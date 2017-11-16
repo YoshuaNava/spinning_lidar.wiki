@@ -1,6 +1,6 @@
 ## Microcontroller
 
-The motor that makes the LIDAR spin around its axis is controlled by a Teensy 3.2 board, with a 72MHz ARM Cortex M4 microcontroller.
+The motor that makes the Hokuyo LIDAR spin around its axis is controlled by a Teensy 3.2 board, with a 72MHz ARM Cortex M4 microcontroller.
 
 ### Programming environment setup
 In order to program the Teensy, you need to download the [Arduino IDE](https://www.arduino.cc/en/Main/Software), and the [Teensyduino add-on](https://www.pjrc.com/teensy/teensyduino.html).
