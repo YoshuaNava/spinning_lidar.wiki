@@ -65,7 +65,7 @@ The main file is *teensy_motor_control.ino*, and it has two headers:
 * *motor_control.h*: this is where all the code related to motor control is stored (PINs setup, encoders and PID)
 * *ros_comm.h*: this is where all the ROS-related code is stored (node handler, publishers and services).
 
-
+---
 # ROS motor control interfaces
 
 ## Motor state topic
