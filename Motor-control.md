@@ -68,6 +68,15 @@ The main file is *teensy_motor_control.ino*, and it has two headers:
 ---
 # ROS motor control interfaces
 
+## Teensy serial interface node
+
+To send command to the motor and read its state, this node has to be running. To launch it, run:
+
+```
+roslaunch spinning_lidar_launch motor_control.launch
+```
+
+
 ## Motor state topic
 
 From the Teensy we publish a topic ```/spinning_lidar/motor_state``` that contains the current angle and velocity of the sensor, the desired speed, and if the motor is stopped or not.
