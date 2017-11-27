@@ -2,7 +2,9 @@
 
 ## Install dependencies
 ```
-sudo apt-get install ros-kinetic-urg-node
+sudo apt-get install ros-kinetic-hector-xacro-tools \
+                     ros-kinetic-urg-node
+                     
 ```
 
 ## Create ROS workspace
