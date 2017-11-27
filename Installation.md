@@ -3,6 +3,7 @@
 ## Install dependencies
 ```
 sudo apt-get install ros-kinetic-hector-xacro-tools \
+                     ros-kinetic-rosserial-arduino \
                      ros-kinetic-urg-node
                      
 ```
