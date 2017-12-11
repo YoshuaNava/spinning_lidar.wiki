@@ -28,7 +28,7 @@ sudo usermod -a -G dialout $USER
 Next, copy the udev rules of the Teensy, so that you can always have read/write permissions on the serial port it gets assigned when you plug it in:
 
 ```
-cd $DD2465_WS/src/spinning_lidar_mapping/
+cd $DD2465_WS/src/spinning_lidar/spinning_lidar_motor_control/
 sudo cp 49-teensy-udev.rules /etc/udev/rules.d/
 ```
 
@@ -83,15 +83,16 @@ From the Teensy we publish a topic ```/spinning_lidar/motor_state``` that contai
 
 ```
 header: 
-  seq: 49205
+  seq: 107
   stamp: 
-    secs: 1510854740
-    nsecs: 764069091
-  frame_id: /odom
+    secs: 1512996391
+    nsecs: 184720022
+  frame_id: "/laser_axis"
 stopped: True
-angle: 3.44507718086
+curr_angle: 0.0
+offset_angle: 0.0
 curr_vel: 0.0
-des_vel: 3.0
+des_vel: 2.35619449615
 ```
 
 ## Motor on/off service
