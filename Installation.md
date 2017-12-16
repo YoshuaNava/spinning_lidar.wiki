@@ -5,6 +5,7 @@
 sudo apt-get install ros-kinetic-hector-xacro-tools \
                      ros-kinetic-laser-pipeline \
                      ros-kinetic-rosserial-arduino \
+                     ros-kinetic-rosserial-python \
                      ros-kinetic-pcl-conversions \
                      ros-kinetic-pcl-ros \
                      ros-kinetic-urg-node
