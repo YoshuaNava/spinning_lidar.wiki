@@ -2,7 +2,8 @@
 
 ## Install dependencies
 ```
-sudo apt-get install ros-kinetic-hector-xacro-tools \
+sudo apt-get install libgazebo7-dev \
+                     ros-kinetic-hector-xacro-tools \
                      ros-kinetic-laser-pipeline \
                      ros-kinetic-rosserial-arduino \
                      ros-kinetic-rosserial-python \
