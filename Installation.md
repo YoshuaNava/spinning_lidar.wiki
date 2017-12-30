@@ -1,3 +1,32 @@
+# External dependencies
+
+## g2o
+This is a necessary dependency if you want to perform loop closure with icpslam.
+
+To build g2o, you'll first need to install some dependencies via apt-get:
+
+```
+sudo apt-get install cmake \
+                     libeigen3-dev \
+                     libqglviewer-qt4-dev \
+                     libqt4-dev \
+                     libsuitesparse-dev \
+                     qt4-qmake
+```
+
+
+Then, to build g2o out-of-source, run the following commands:
+```
+cd workspace
+git clone https://github.com/RainerKuemmerle/g2o.git
+cd g2o
+mkdir build
+cd build
+cmake ..
+make -j4
+sudo make install
+```
+
 # ROS workspace setup
 
 ## Install dependencies
