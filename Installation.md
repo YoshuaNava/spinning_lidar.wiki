@@ -8,7 +8,7 @@ To build g2o, you'll first need to install some dependencies via apt-get:
 ```
 sudo apt-get install cmake \
                      libeigen3-dev \
-                     libqglviewer-qt4-dev \
+                     libqglviewer-dev-qt4 \
                      libqt4-dev \
                      libsuitesparse-dev \
                      qt4-qmake
