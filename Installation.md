@@ -1,7 +1,8 @@
 # External dependencies
+This are necessary dependencies if you want to perform loop closure with icpslam.
+
 
 ## g2o
-This is a necessary dependency if you want to perform loop closure with icpslam.
 
 To build g2o, you'll first need to install some dependencies via apt-get:
 
@@ -26,6 +27,22 @@ cmake ..
 make -j4
 sudo make install
 ```
+
+## GTSAM
+This is a necessary dependency if you want to perform loop closure with icpslam.
+
+To build GTSAM out-of-source, run the following commands:
+```
+cd workspace
+git clone https://bitbucket.org/gtborg/gtsam.git
+cd gtsam
+mkdir build
+cd build
+cmake ..
+make -j4
+sudo make install
+```
+
 
 # ROS workspace setup
 
