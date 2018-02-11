@@ -43,4 +43,4 @@ Once you have configured your network, run:
 roslaunch spinning_lidar_launch hokuyo_urg.launch 
 ```
 
-You should be able to visualize the LIDAR readings by opening rviz and adding the topic ```spinning_lidar/scan```
+You should be able to visualize the LIDAR readings by opening rviz and adding the topic ```/spinning_lidar/scan```
