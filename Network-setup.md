@@ -1,7 +1,7 @@
 ### IP settings
 Using an Ethernet cable connect the Hokuyo sensor to your computer.
 
-Find out the ID of the Ethernet port to which you connected it. Once you know its ID, you have to set up a static IP (in the network 192.168.0.0/24) on it. The Hokuyo sensor we're using has the IP ```192.168.0.10``` configured by default. To set up the IP of your PC port, run:
+Find out the ID of the Ethernet port to which you connected it. Once you know its ID, you'll have to set up a static IP (in the network 192.168.0.0/24) on it. The Hokuyo sensor we're using has the IP ```192.168.0.10``` configured by default. To set up the IP of your PC port, run:
 
 ```
 sudo ifconfig <port_id> 192.168.0.5/24
