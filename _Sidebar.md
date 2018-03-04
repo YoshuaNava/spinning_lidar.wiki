@@ -7,6 +7,8 @@
 
 [[Calibration]]
 
+[[Motor control]]
+
 # ROS nodes
 [[Simulator]]
 
